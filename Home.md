@@ -1,4 +1,5 @@
-This is a book about PM life.
+### This is a book about PM life
+
 So far as we know, PM works with Jirang inspired. Jitang Real makes sense ?
 
 NO !
@@ -6,3 +7,6 @@ NO !
 As a Jitang Hacker, 8 years PM tell you the truth !
 
 好人一生平安！
+
+---
+
