@@ -11,4 +11,4 @@ As a Jitang Hacker, 8 years PM tell you the truth !
 ---
 ### 目录
 
-[大纲](//outline/outline.md)
+[大纲](/outline/outline.md)
