@@ -7,6 +7,21 @@ NO !
 As a Jitang Hacker, 8 years PM tell you the truth !
 
 好人一生平安！
+---
+多年不用 git 管理项目，给自己做个使用备忘：
+
+1. git bash 很方便：
+
+- windows 用的 git bash ：https://gitforwindows.org/
+
+- windows 的图像化界面工具：https://desktop.github.com/
+
+- 链接到这个库：  
+git clone https://github.com/songmaochong/pmbooks_about_anti_jitang.wiki.git
+
+- git 使用指南：https://www.yiibai.com/git
+
+- markdown 使用指南：https://www.jianshu.com/p/191d1e21f7ed
 
 ---
 ### 目录
