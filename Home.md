@@ -17,7 +17,7 @@ As a Jitang Hacker, 8 years PM tell you the truth !
 - windows 的图像化界面工具：https://desktop.github.com/
 
 - 链接到这个库：  
-git clone https://github.com/songmaochong/pmbooks_about_anti_jitang.wiki.git
+`git clone https://github.com/songmaochong/pmbooks_about_anti_jitang.wiki.git`
 
 - git 使用指南：https://www.yiibai.com/git
 
