@@ -10,7 +10,7 @@ As a Jitang Hacker, 8 years PM tell you the truth !
 ---
 多年不用 git 管理项目，给自己做个使用备忘：
 
-1. git bash 很方便：
+- git bash 很方便：
 
 - windows 用的 git bash ：https://gitforwindows.org/
 
