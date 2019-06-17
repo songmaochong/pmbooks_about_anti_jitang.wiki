@@ -6,6 +6,8 @@ NO !
 
 As a Jitang Hacker, 8 years PM tell you the truth !
 
+http://naotu.baidu.com/file/3e6e0364d388552a64c1268487c7a315?token=97c89b9792ad5f1d
+
 好人一生平安！
 ---
 多年不用 git 管理项目，给自己做个使用备忘：
